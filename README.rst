@@ -56,7 +56,7 @@ You can use **AntiFP2** in three main ways:
 
 .. code-block:: bash
 
-   git clone https://github.com/patrik-ackerman/antifp2.git
+   git clone https://github.com/raghavagps/antifp2.git
    cd antifp2
 
 🔹 **Option 2 — Install via pip**  
